@@ -1,0 +1,11 @@
+[project]
+name = "simple-mcp-server"
+version = "0.1.0"
+description = "Minimal MCP server for Secure Access Allowed traffic generation"
+requires-python = ">=3.13"
+dependencies = [
+    "fastmcp>=2.14.4",
+]
+
+[tool.setuptools]
+py-modules = ["server"]
